@@ -1,0 +1,19 @@
+{
+  "home": {
+    "title": "This is Home Page"
+  },
+  "about": {
+    "title": "This is About Page"
+  },
+  "contact": {
+    "title": "This is Contact Page"
+  },
+  "navbar": {
+    "home": "Home",
+    "about": "About",
+    "contact": "Contact"
+  },
+  "footer": {
+    "description": "This is Footer."
+  }
+}

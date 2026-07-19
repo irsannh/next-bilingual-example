@@ -1,0 +1,19 @@
+{
+  "home": {
+    "title": "Ini Adalah Halaman Beranda"
+  },
+  "about": {
+    "title": "Ini Adalah Halaman Tentang"
+  },
+  "contact": {
+    "title": "Ini Adalah Halaman Kontak"
+  },
+  "navbar": {
+    "home": "Beranda",
+    "about": "Tentang",
+    "contact": "Kontak"
+  },
+  "footer": {
+    "description": "Ini Adalah Footer."
+  }
+}
